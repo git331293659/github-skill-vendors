@@ -2,7 +2,7 @@
   {
     "name": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
-    "stars": 330574,
+    "stars": 330629,
     "desc": "An agentic skills framework & software development methodology that works.",
     "pushed_at": "2026-11-28",
     "created_at": "2025-10-09",
@@ -18,7 +18,7 @@
   {
     "name": "affaan-m/ECC",
     "url": "https://github.com/affaan-m/ECC",
-    "stars": 314564,
+    "stars": 314606,
     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-01-18",
@@ -34,7 +34,7 @@
   {
     "name": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 202953,
+    "stars": 202993,
     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "pushed_at": "2026-11-22",
     "created_at": "2026-06-12",
@@ -50,7 +50,7 @@
   {
     "name": "farion1231/cc-switch",
     "url": "https://github.com/farion1231/cc-switch",
-    "stars": 158520,
+    "stars": 158539,
     "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
     "pushed_at": "2026-12-02",
     "created_at": "2025-08-04",
@@ -66,7 +66,7 @@
   {
     "name": "anthropics/claude-code",
     "url": "https://github.com/anthropics/claude-code",
-    "stars": 157789,
+    "stars": 157801,
     "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
     "pushed_at": "2026-12-02",
     "created_at": "2025-02-22",
@@ -82,7 +82,7 @@
   {
     "name": "Graphify-Labs/graphify",
     "url": "https://github.com/Graphify-Labs/graphify",
-    "stars": 155888,
+    "stars": 155915,
     "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
     "pushed_at": "2026-11-30",
     "created_at": "2026-04-03",
@@ -98,7 +98,7 @@
   {
     "name": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
-    "stars": 149442,
+    "stars": 149596,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "pushed_at": "2026-12-02",
     "created_at": "2026-03-17",
@@ -114,7 +114,7 @@
   {
     "name": "x1xhlol/system-prompts-and-models-of-ai-tools",
     "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-    "stars": 144957,
+    "stars": 144958,
     "desc": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
     "pushed_at": "2026-10-12",
     "created_at": "2025-03-05",
@@ -130,7 +130,7 @@
   {
     "name": "garrytan/gstack",
     "url": "https://github.com/garrytan/gstack",
-    "stars": 143189,
+    "stars": 143196,
     "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
     "pushed_at": "2026-12-02",
     "created_at": "2026-03-11",
@@ -146,9 +146,9 @@
   {
     "name": "earendil-works/pi",
     "url": "https://github.com/earendil-works/pi",
-    "stars": 125099,
+    "stars": 125117,
     "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "pushed_at": "2026-12-01",
+    "pushed_at": "2026-12-02",
     "created_at": "2025-08-09",
     "language": "TypeScript",
     "license": "MIT",
@@ -162,7 +162,7 @@
   {
     "name": "JuliusBrussee/caveman",
     "url": "https://github.com/JuliusBrussee/caveman",
-    "stars": 124234,
+    "stars": 124244,
     "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-04-04",
@@ -178,7 +178,7 @@
   {
     "name": "Leonxlnx/taste-skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
-    "stars": 124156,
+    "stars": 124184,
     "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "pushed_at": "2026-11-26",
     "created_at": "2026-02-19",
@@ -194,7 +194,7 @@
   {
     "name": "addyosmani/agent-skills",
     "url": "https://github.com/addyosmani/agent-skills",
-    "stars": 121861,
+    "stars": 121880,
     "desc": "Production-grade engineering skills for AI coding agents.",
     "pushed_at": "2026-11-24",
     "created_at": "2026-02-15",
@@ -210,7 +210,7 @@
   {
     "name": "thedotmack/claude-mem",
     "url": "https://github.com/thedotmack/claude-mem",
-    "stars": 121194,
+    "stars": 121204,
     "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
     "pushed_at": "2026-12-02",
     "created_at": "2025-08-31",
@@ -226,7 +226,7 @@
   {
     "name": "Panniantong/Agent-Reach",
     "url": "https://github.com/Panniantong/Agent-Reach",
-    "stars": 116468,
+    "stars": 116487,
     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "pushed_at": "2026-11-24",
     "created_at": "2026-02-24",
@@ -242,9 +242,9 @@
   {
     "name": "nexu-io/open-design",
     "url": "https://github.com/nexu-io/open-design",
-    "stars": 110600,
+    "stars": 110612,
     "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-    "pushed_at": "2026-12-01",
+    "pushed_at": "2026-12-02",
     "created_at": "2026-04-28",
     "language": "TypeScript",
     "license": "Apache-2.0",
@@ -258,7 +258,7 @@
   {
     "name": "Egonex-AI/Understand-Anything",
     "url": "https://github.com/Egonex-AI/Understand-Anything",
-    "stars": 95102,
+    "stars": 95108,
     "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
     "pushed_at": "2026-11-25",
     "created_at": "2026-03-15",
@@ -274,7 +274,7 @@
   {
     "name": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
-    "stars": 94125,
+    "stars": 94171,
     "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "pushed_at": "2026-12-02",
     "created_at": "2026-03-10",
@@ -290,7 +290,7 @@
   {
     "name": "career-ops-hq/career-ops",
     "url": "https://github.com/career-ops-hq/career-ops",
-    "stars": 85957,
+    "stars": 85966,
     "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-04-04",
@@ -306,7 +306,7 @@
   {
     "name": "OpenMontageInc/OpenMontage",
     "url": "https://github.com/OpenMontageInc/OpenMontage",
-    "stars": 84912,
+    "stars": 84924,
     "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-03-29",
@@ -322,7 +322,7 @@
   {
     "name": "fighting41love/funNLP",
     "url": "https://github.com/fighting41love/funNLP",
-    "stars": 84852,
+    "stars": 84853,
     "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT & ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&基准模型&语料库&排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具",
     "pushed_at": "2024-05-10",
     "created_at": "2018-08-21",
@@ -338,7 +338,7 @@
   {
     "name": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
-    "stars": 78936,
+    "stars": 78977,
     "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
     "pushed_at": "2026-12-01",
     "created_at": "2026-01-23",
@@ -354,7 +354,7 @@
   {
     "name": "router-for-me/CLIProxyAPI",
     "url": "https://github.com/router-for-me/CLIProxyAPI",
-    "stars": 59848,
+    "stars": 59851,
     "desc": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
     "pushed_at": "2026-12-01",
     "created_at": "2025-07-01",
@@ -370,7 +370,7 @@
   {
     "name": "obsidianmd/obsidian-skills",
     "url": "https://github.com/obsidianmd/obsidian-skills",
-    "stars": 55614,
+    "stars": 55632,
     "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
     "pushed_at": "2026-11-26",
     "created_at": "2026-01-02",
@@ -386,7 +386,7 @@
   {
     "name": "herdrdev/herdr",
     "url": "https://github.com/herdrdev/herdr",
-    "stars": 53831,
+    "stars": 53838,
     "desc": "the runtime your coding agents live on",
     "pushed_at": "2026-12-01",
     "created_at": "2026-03-27",
@@ -402,7 +402,7 @@
   {
     "name": "sickn33/agentic-awesome-skills",
     "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "stars": 50680,
+    "stars": 50681,
     "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-01-14",
@@ -434,7 +434,7 @@
   {
     "name": "yetone/magpie",
     "url": "https://github.com/yetone/magpie",
-    "stars": 44364,
+    "stars": 44407,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "pushed_at": "2026-12-02",
     "created_at": "2026-09-23",
@@ -450,7 +450,7 @@
   {
     "name": "hypit-ai/hypit",
     "url": "https://github.com/hypit-ai/hypit",
-    "stars": 32036,
+    "stars": 32039,
     "desc": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-07-29",
@@ -466,7 +466,7 @@
   {
     "name": "lemomo-ai/lemo-opuscar",
     "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "stars": 23662,
+    "stars": 23700,
     "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
     "pushed_at": "2026-11-26",
     "created_at": "2026-09-26",
@@ -498,7 +498,7 @@
   {
     "name": "HBAI-Ltd/Toonflow-app",
     "url": "https://github.com/HBAI-Ltd/Toonflow-app",
-    "stars": 23419,
+    "stars": 23422,
     "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
     "pushed_at": "2026-11-27",
     "created_at": "2026-01-29",
@@ -515,7 +515,7 @@
   {
     "name": "Evil0ctal/Douyin_TikTok_Download_API",
     "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-    "stars": 21684,
+    "stars": 21685,
     "desc": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
     "pushed_at": "2026-12-01",
     "created_at": "2021-11-07",
@@ -531,7 +531,7 @@
   {
     "name": "google/artemis",
     "url": "https://github.com/google/artemis",
-    "stars": 18324,
+    "stars": 18325,
     "desc": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
     "pushed_at": "2026-10-01",
     "created_at": "2026-08-13",
@@ -547,9 +547,9 @@
   {
     "name": "nexu-io/openmotion",
     "url": "https://github.com/nexu-io/openmotion",
-    "stars": 18154,
+    "stars": 18167,
     "desc": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
-    "pushed_at": "2026-12-01",
+    "pushed_at": "2026-12-02",
     "created_at": "2026-05-11",
     "language": "TypeScript",
     "license": "Apache-2.0",
@@ -563,7 +563,7 @@
   {
     "name": "chatfire-AI/huobao-drama",
     "url": "https://github.com/chatfire-AI/huobao-drama",
-    "stars": 18152,
+    "stars": 18157,
     "desc": "🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》  Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sentence to Complete Drama: Fully Automated from Script to Final Video\"",
     "pushed_at": "2026-12-01",
     "created_at": "2026-01-05",
@@ -579,7 +579,7 @@
   {
     "name": "palmier-io/palmier-pro",
     "url": "https://github.com/palmier-io/palmier-pro",
-    "stars": 14828,
+    "stars": 14829,
     "desc": "macOS video editor built for AI",
     "pushed_at": "2026-12-01",
     "created_at": "2026-04-07",
@@ -595,7 +595,7 @@
   {
     "name": "kajisho5/ffmpeg-skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "stars": 13380,
+    "stars": 13405,
     "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-09-03",
@@ -627,7 +627,7 @@
   {
     "name": "erkamyaman/rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
-    "stars": 12666,
+    "stars": 12692,
     "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
     "pushed_at": "2026-12-02",
     "created_at": "2026-11-16",
@@ -643,7 +643,7 @@
   {
     "name": "miqdadbadjuber/anti-slop",
     "url": "https://github.com/miqdadbadjuber/anti-slop",
-    "stars": 10605,
+    "stars": 10614,
     "desc": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
     "pushed_at": "2026-11-29",
     "created_at": "2026-08-07",
@@ -659,7 +659,7 @@
   {
     "name": "patch-gg/pixelfx",
     "url": "https://github.com/patch-gg/pixelfx",
-    "stars": 10374,
+    "stars": 10385,
     "desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
     "pushed_at": "2026-11-13",
     "created_at": "2026-10-30",
@@ -675,7 +675,7 @@
   {
     "name": "openfilm/openfilm",
     "url": "https://github.com/openfilm/openfilm",
-    "stars": 10065,
+    "stars": 10070,
     "desc": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-10-04",
@@ -693,7 +693,7 @@
   {
     "name": "zai-org/ZCode",
     "url": "https://github.com/zai-org/ZCode",
-    "stars": 9010,
+    "stars": 9012,
     "desc": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
     "pushed_at": "2026-11-23",
     "created_at": "2026-09-20",
@@ -709,7 +709,7 @@
   {
     "name": "cporter202/API-mega-list",
     "url": "https://github.com/cporter202/API-mega-list",
-    "stars": 8477,
+    "stars": 8478,
     "desc": "This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪",
     "pushed_at": "2026-11-27",
     "created_at": "2025-12-09",
@@ -725,7 +725,7 @@
   {
     "name": "kaankiziltug/logo-design-skill",
     "url": "https://github.com/kaankiziltug/logo-design-skill",
-    "stars": 8283,
+    "stars": 8291,
     "desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
     "pushed_at": "2026-11-13",
     "created_at": "2026-09-26",
@@ -741,7 +741,7 @@
   {
     "name": "Oldcircle/geo-sleuth",
     "url": "https://github.com/Oldcircle/geo-sleuth",
-    "stars": 8019,
+    "stars": 8025,
     "desc": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
     "pushed_at": "2026-11-29",
     "created_at": "2026-09-18",
@@ -757,7 +757,7 @@
   {
     "name": "Louis-CFM/coucou",
     "url": "https://github.com/Louis-CFM/coucou",
-    "stars": 7539,
+    "stars": 7541,
     "desc": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-09-27",
@@ -789,7 +789,7 @@
   {
     "name": "qybaihe/bla",
     "url": "https://github.com/qybaihe/bla",
-    "stars": 7452,
+    "stars": 7454,
     "desc": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
     "pushed_at": "2026-11-30",
     "created_at": "2026-10-25",
@@ -805,7 +805,7 @@
   {
     "name": "eternityspring/shuohao-skills",
     "url": "https://github.com/eternityspring/shuohao-skills",
-    "stars": 7407,
+    "stars": 7412,
     "desc": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
     "pushed_at": "2026-11-09",
     "created_at": "2026-08-06",
@@ -823,7 +823,7 @@
   {
     "name": "yi1108/printfilm",
     "url": "https://github.com/yi1108/printfilm",
-    "stars": 7102,
+    "stars": 7101,
     "desc": "PRINTFILM: AI short-video marketing and AI short-drama creation platform",
     "pushed_at": "2026-11-27",
     "created_at": "2026-09-10",
@@ -856,7 +856,7 @@
   {
     "name": "YILS-LIN/short-video-factory",
     "url": "https://github.com/YILS-LIN/short-video-factory",
-    "stars": 6360,
+    "stars": 6361,
     "desc": "一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool",
     "pushed_at": "2026-11-26",
     "created_at": "2025-07-09",
@@ -889,7 +889,7 @@
   {
     "name": "zenstory-ai/drama-skills",
     "url": "https://github.com/zenstory-ai/drama-skills",
-    "stars": 5291,
+    "stars": 5294,
     "desc": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
     "pushed_at": "2026-12-01",
     "created_at": "2026-07-16",
@@ -937,7 +937,7 @@
   {
     "name": "3441293738/creatorhub",
     "url": "https://github.com/3441293738/creatorhub",
-    "stars": 4361,
+    "stars": 4364,
     "desc": "多平台内容监控·采集·搬运 一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok / 哔哩哔哩 / Instagram / 海外小红书(rednote) / X(Twitter) / Facebook / YouTube",
     "pushed_at": "2026-12-02",
     "created_at": "2026-07-03",
@@ -952,9 +952,25 @@
     ]
   },
   {
+    "name": "kriasoft/graphql-starter-kit",
+    "url": "https://github.com/kriasoft/graphql-starter-kit",
+    "stars": 3965,
+    "desc": "💥  Monorepo template (seed project) pre-configured with GraphQL API, PostgreSQL, React, and Joy UI.",
+    "pushed_at": "2024-11-10",
+    "created_at": "2016-09-30",
+    "language": "TypeScript",
+    "license": "MIT",
+    "tags": [
+      "漫剧/短剧"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
     "name": "0xsline/OpenChatCut",
     "url": "https://github.com/0xsline/OpenChatCut",
-    "stars": 3440,
+    "stars": 3443,
     "desc": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-07-15",
@@ -970,7 +986,7 @@
   {
     "name": "sarpstar/cinecode",
     "url": "https://github.com/sarpstar/cinecode",
-    "stars": 3302,
+    "stars": 3303,
     "desc": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
     "pushed_at": "2026-11-12",
     "created_at": "2026-11-03",
@@ -1002,7 +1018,7 @@
   {
     "name": "UnderleveledBuilder/awesome-short-drama-skills",
     "url": "https://github.com/UnderleveledBuilder/awesome-short-drama-skills",
-    "stars": 3041,
+    "stars": 3042,
     "desc": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts",
     "pushed_at": "2026-11-30",
     "created_at": "2026-10-13",
@@ -1036,7 +1052,7 @@
   {
     "name": "glanderness/BeefTV",
     "url": "https://github.com/glanderness/BeefTV",
-    "stars": 2747,
+    "stars": 2752,
     "desc": "High-performance · Lightweight · AI Native Video workspace. 面向 AI 时代的视频创作工作台。 在画布中，和Agent一起自由连接创意和素材。",
     "pushed_at": "2026-12-01",
     "created_at": "2026-09-24",
@@ -1068,7 +1084,7 @@
   {
     "name": "gnipbao/story-to-handdrawn-video",
     "url": "https://github.com/gnipbao/story-to-handdrawn-video",
-    "stars": 2571,
+    "stars": 2572,
     "desc": "Agent skill: convert Chinese story copy or ordered images into a hand-drawn diary-comic animation (silent MP4 picture track).",
     "pushed_at": "2026-09-22",
     "created_at": "2026-07-21",
@@ -1147,6 +1163,22 @@
     ]
   },
   {
+    "name": "Anil-matcha/Seedance-3-API",
+    "url": "https://github.com/Anil-matcha/Seedance-3-API",
+    "stars": 2147,
+    "desc": "Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI",
+    "pushed_at": "2026-11-30",
+    "created_at": "2023-05-05",
+    "language": null,
+    "license": "MIT",
+    "tags": [
+      "漫剧/短剧"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
     "name": "BetaStreetOmnis/xhs_ai_publisher",
     "url": "https://github.com/BetaStreetOmnis/xhs_ai_publisher",
     "stars": 2102,
@@ -1165,7 +1197,7 @@
   {
     "name": "edenfunf/reelmimic",
     "url": "https://github.com/edenfunf/reelmimic",
-    "stars": 2014,
+    "stars": 2015,
     "desc": "Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex agents rebuild its pacing, shots and transitions as a new original animation.",
     "pushed_at": "2026-11-21",
     "created_at": "2026-09-28",
@@ -1189,6 +1221,22 @@
     "license": "Apache-2.0",
     "tags": [
       "漫剧/短剧"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
+    "name": "Kosinkadink/ComfyUI-VideoHelperSuite",
+    "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
+    "stars": 1944,
+    "desc": "Nodes related to video workflows",
+    "pushed_at": "2026-11-24",
+    "created_at": "2023-09-23",
+    "language": "Python",
+    "license": "GPL-3.0",
+    "tags": [
+      "自动剪辑"
     ],
     "kind": [
       "热门"
@@ -1407,7 +1455,7 @@
   {
     "name": "Forward-Future/scarlet",
     "url": "https://github.com/Forward-Future/scarlet",
-    "stars": 1065,
+    "stars": 1066,
     "desc": "Scarlet is an AI video editor for macOS and Windows.",
     "pushed_at": "2026-12-02",
     "created_at": "2026-11-13",
@@ -1424,7 +1472,7 @@
   {
     "name": "kurbaitaev/ghost-editor",
     "url": "https://github.com/kurbaitaev/ghost-editor",
-    "stars": 1013,
+    "stars": 1015,
     "desc": "Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 19 styles.",
     "pushed_at": "2026-12-01",
     "created_at": "2026-09-24",
@@ -1440,7 +1488,7 @@
   {
     "name": "cutetailbud/ff-ruyijs",
     "url": "https://github.com/cutetailbud/ff-ruyijs",
-    "stars": 1000,
+    "stars": 1001,
     "desc": "This is a lightweight, headless browser purpose-built for AI agents (such as Codex or Claude Code) to perform browser automation tasks; it is designed to navigate through various web protection systems, login processes, and reverse-engineering scenarios",
     "pushed_at": "2026-11-26",
     "created_at": "2026-10-28",
@@ -1488,6 +1536,22 @@
     ]
   },
   {
+    "name": "artokun/comfyui-mcp",
+    "url": "https://github.com/artokun/comfyui-mcp",
+    "stars": 972,
+    "desc": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.",
+    "pushed_at": "2026-11-30",
+    "created_at": "2026-02-15",
+    "language": "TypeScript",
+    "license": "MIT",
+    "tags": [
+      "自动剪辑"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
     "name": "0xAllenChen/spider_reverse",
     "url": "https://github.com/0xAllenChen/spider_reverse",
     "stars": 950,
@@ -1504,9 +1568,25 @@
     ]
   },
   {
+    "name": "nkxx188/ComfyUI-MiniMaxH3-Easy",
+    "url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy",
+    "stars": 942,
+    "desc": "The easiest way to use MiniMax H3. One compact workflow for T2V, I2V, first/last-frame, and reference video generation, with a unified multi-media input, powerful @ references, and inline dialogue blocks. Less wiring. More creative control.",
+    "pushed_at": "2026-11-13",
+    "created_at": "2026-08-05",
+    "language": "JavaScript",
+    "license": "MIT",
+    "tags": [
+      "自动剪辑"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
     "name": "nexscope-ai/Amazon-Skills",
     "url": "https://github.com/nexscope-ai/Amazon-Skills",
-    "stars": 924,
+    "stars": 925,
     "desc": "Free AI agent skills for Amazon sellers—  keyword research, competitor analysis, listing audit & more. Works with OpenClaw, Claude Code, Cursor, Windsurf, Codex and any agent that supports the Skills format.",
     "pushed_at": "2026-11-11",
     "created_at": "2026-03-10",
@@ -1584,6 +1664,22 @@
     ]
   },
   {
+    "name": "netaart/comfyui-browser",
+    "url": "https://github.com/netaart/comfyui-browser",
+    "stars": 680,
+    "desc": "An image/video/workflow browser and manager for ComfyUI.",
+    "pushed_at": "2026-08-09",
+    "created_at": "2023-11-26",
+    "language": "Svelte",
+    "license": "",
+    "tags": [
+      "自动剪辑"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
     "name": "innocommerce/innoshop",
     "url": "https://github.com/innocommerce/innoshop",
     "stars": 674,
@@ -1609,7 +1705,8 @@
     "language": "JavaScript",
     "license": "MIT",
     "tags": [
-      "批量出片"
+      "批量出片",
+      "自动剪辑"
     ],
     "kind": [
       "热门"
@@ -1618,7 +1715,7 @@
   {
     "name": "V1ki/dsh-plugin-subscriptions",
     "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
-    "stars": 651,
+    "stars": 652,
     "desc": "Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys",
     "pushed_at": "2026-11-30",
     "created_at": "2026-08-14",
@@ -1659,6 +1756,38 @@
     "license": "AGPL-3.0",
     "tags": [
       "自动剪辑"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
+    "name": "wildminder/awesome-ltx2",
+    "url": "https://github.com/wildminder/awesome-ltx2",
+    "stars": 605,
+    "desc": "All available LTX-2 models, encoders, workflows, LoRAs for ComfyUI",
+    "pushed_at": "2026-11-13",
+    "created_at": "2026-01-10",
+    "language": null,
+    "license": "",
+    "tags": [
+      "自动剪辑"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
+    "name": "Anil-matcha/Open-AI-Micro-Drama-Generator",
+    "url": "https://github.com/Anil-matcha/Open-AI-Micro-Drama-Generator",
+    "stars": 602,
+    "desc": "AI short drama & micro-drama video generator — turns any idea into a complete short-form drama using multi-agent AI pipeline (screenwriter → storyboard → frames → video). Seedance 2 VIP, Kling 3.0 Pro, Veo 3.1, Sora 2. Seedance 3.0 API & Spicy updates.",
+    "pushed_at": "2026-11-30",
+    "created_at": "2023-06-14",
+    "language": "Python",
+    "license": "",
+    "tags": [
+      "漫剧/短剧"
     ],
     "kind": [
       "热门"
@@ -1761,6 +1890,23 @@
     ]
   },
   {
+    "name": "wideeyededi/uncensored-nsfw-ai-video-api",
+    "url": "https://github.com/wideeyededi/uncensored-nsfw-ai-video-api",
+    "stars": 527,
+    "desc": "Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, AI character & companion video, 18+ text-to-video / image-to-video, async tasks, webhooks, credits billing. 成人向 AI 视频生成 API：Seedance Spicy（2.5 / 3.0 NSFW）、Wan NSFW、AI 角色/陪伴视频、文生/图生视频、异步任务、积分计费、接入指南。",
+    "pushed_at": "2026-11-21",
+    "created_at": "2026-11-02",
+    "language": null,
+    "license": "MIT",
+    "tags": [
+      "漫剧/短剧"
+    ],
+    "kind": [
+      "热门",
+      "新秀"
+    ]
+  },
+  {
     "name": "YeJe-cpu/SeeCut",
     "url": "https://github.com/YeJe-cpu/SeeCut",
     "stars": 526,
@@ -1775,6 +1921,22 @@
     "kind": [
       "新秀",
       "热门"
+    ]
+  },
+  {
+    "name": "nniiovoo/encrypted-note",
+    "url": "https://github.com/nniiovoo/encrypted-note",
+    "stars": 523,
+    "desc": "Offline, encrypted vault for seed phrases, private keys, passwords and API keys. Also used by agents.",
+    "pushed_at": "2026-11-28",
+    "created_at": "2026-09-24",
+    "language": "Rust",
+    "license": "MIT",
+    "tags": [
+      "漫剧/短剧"
+    ],
+    "kind": [
+      "新秀"
     ]
   },
   {
@@ -1826,6 +1988,70 @@
     ]
   },
   {
+    "name": "fujc683/seedance-2-5-flash-free-tier",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-free-tier",
+    "stars": 456,
+    "desc": "How many seconds of Seedance 2.5 Flash free credits buy.",
+    "pushed_at": "2026-11-16",
+    "created_at": "2026-11-16",
+    "language": null,
+    "license": "NOASSERTION",
+    "tags": [
+      "漫剧/短剧"
+    ],
+    "kind": [
+      "新秀"
+    ]
+  },
+  {
+    "name": "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+    "stars": 449,
+    "desc": "AI filmmaking camera control with Seedance 2.5 and three.js: direct the camera with a reference video. 137 cinematic camera moves and templates, prompts, Tein MCP and API setup. Get a Seedance 2.5 key: https://tein.ai",
+    "pushed_at": "2026-11-07",
+    "created_at": "2026-11-07",
+    "language": "TypeScript",
+    "license": "MIT",
+    "tags": [
+      "漫剧/短剧"
+    ],
+    "kind": [
+      "新秀"
+    ]
+  },
+  {
+    "name": "fujc683/seedance-2-5-flash-api-proxy",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-api-proxy",
+    "stars": 448,
+    "desc": "Seedance 2.5 Flash relay API: one key, Alipay payment, no VPN needed.",
+    "pushed_at": "2026-11-16",
+    "created_at": "2026-11-16",
+    "language": null,
+    "license": "NOASSERTION",
+    "tags": [
+      "漫剧/短剧"
+    ],
+    "kind": [
+      "新秀"
+    ]
+  },
+  {
+    "name": "fujc683/seedance-2-5-flash-alternatives",
+    "url": "https://github.com/fujc683/seedance-2-5-flash-alternatives",
+    "stars": 444,
+    "desc": "Seedance 2.5 Flash vs Seedance 2.0, Kling 4.0 Flash and Veo 3.",
+    "pushed_at": "2026-11-16",
+    "created_at": "2026-11-16",
+    "language": null,
+    "license": "NOASSERTION",
+    "tags": [
+      "漫剧/短剧"
+    ],
+    "kind": [
+      "新秀"
+    ]
+  },
+  {
     "name": "JuneYaooo/awesome-ai-media-cn",
     "url": "https://github.com/JuneYaooo/awesome-ai-media-cn",
     "stars": 436,
@@ -1860,7 +2086,7 @@
   {
     "name": "jaisurya-dev-art/rigby2d",
     "url": "https://github.com/jaisurya-dev-art/rigby2d",
-    "stars": 430,
+    "stars": 431,
     "desc": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
     "pushed_at": "2026-12-01",
     "created_at": "2026-10-13",
@@ -1877,9 +2103,9 @@
   {
     "name": "Sxuan-Coder/open-apex-drama",
     "url": "https://github.com/Sxuan-Coder/open-apex-drama",
-    "stars": 398,
+    "stars": 399,
     "desc": "第三方红果短剧多端，免登录、免广告、免费使用，支持真人剧、漫剧、AI短剧等。支持Windows、MacOS和安卓、IOS多端播放",
-    "pushed_at": "2026-12-01",
+    "pushed_at": "2026-12-02",
     "created_at": "2026-11-06",
     "language": "Dart",
     "license": "AGPL-3.0",
@@ -1955,6 +2181,22 @@
     ]
   },
   {
+    "name": "oil-oil/video-publisher-skill",
+    "url": "https://github.com/oil-oil/video-publisher-skill",
+    "stars": 306,
+    "desc": "将视频、标题和封面准备为经过核验的多平台草稿，支持恢复上传，停在最终发布之前。",
+    "pushed_at": "2026-11-25",
+    "created_at": "2026-07-14",
+    "language": "JavaScript",
+    "license": "MIT",
+    "tags": [
+      "电商自运营"
+    ],
+    "kind": [
+      "热门"
+    ]
+  },
+  {
     "name": "sayantann11/all-classification-templetes-for-ML",
     "url": "https://github.com/sayantann11/all-classification-templetes-for-ML",
     "stars": 305,
@@ -1971,25 +2213,9 @@
     ]
   },
   {
-    "name": "oil-oil/video-publisher-skill",
-    "url": "https://github.com/oil-oil/video-publisher-skill",
-    "stars": 304,
-    "desc": "将视频、标题和封面准备为经过核验的多平台草稿，支持恢复上传，停在最终发布之前。",
-    "pushed_at": "2026-11-25",
-    "created_at": "2026-07-14",
-    "language": "JavaScript",
-    "license": "MIT",
-    "tags": [
-      "电商自运营"
-    ],
-    "kind": [
-      "热门"
-    ]
-  },
-  {
     "name": "tobennapavlov73/character-animator-2026",
     "url": "https://github.com/tobennapavlov73/character-animator-2026",
-    "stars": 260,
+    "stars": 264,
     "desc": "Character Animator 2026 for Windows 10/11. Animates 2D characters in real time using your webcam and microphone to capture facial expressions, lip sync and gestures, then exports scenes for livestreams or video projects.",
     "pushed_at": "2026-11-28",
     "created_at": "2026-11-28",
@@ -2005,7 +2231,7 @@
   {
     "name": "SibtainOcn/Hazel",
     "url": "https://github.com/SibtainOcn/Hazel",
-    "stars": 213,
+    "stars": 214,
     "desc": "Hazel 🍂✨ A modern clean interface android app to save videos, audio, stories, images and playlists from YouTube, Instagram and 1500+ sites using YT-DLP and GALLERY-DL",
     "pushed_at": "2026-12-01",
     "created_at": "2026-08-28",
@@ -2147,6 +2373,22 @@
     ]
   },
   {
+    "name": "pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow",
+    "url": "https://github.com/pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow",
+    "stars": 123,
+    "desc": "Accelerated MiniMax H3 FL2VA workflow for ComfyUI: first/last-frame video with synchronized audio, pi-H3 2/4-step adapters, Sol attention and DWD decoding. RTX 3060 12GB tested.",
+    "pushed_at": "2026-11-23",
+    "created_at": "2026-11-23",
+    "language": null,
+    "license": "",
+    "tags": [
+      "自动剪辑"
+    ],
+    "kind": [
+      "新秀"
+    ]
+  },
+  {
     "name": "medhachim/CapRocket",
     "url": "https://github.com/medhachim/CapRocket",
     "stars": 119,
@@ -2155,6 +2397,22 @@
     "created_at": "2026-10-20",
     "language": "JavaScript",
     "license": "",
+    "tags": [
+      "自动剪辑"
+    ],
+    "kind": [
+      "新秀"
+    ]
+  },
+  {
+    "name": "Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs",
+    "url": "https://github.com/Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs",
+    "stars": 119,
+    "desc": "Fix melted, blurry far faces in MiniMax H3 videos in ComfyUI. No re-render, original audio kept. Workflow + H3 Face Size Fade node by PixelAI Labs.",
+    "pushed_at": "2026-11-19",
+    "created_at": "2026-11-19",
+    "language": "Python",
+    "license": "MIT",
     "tags": [
       "自动剪辑"
     ],
@@ -2205,6 +2463,38 @@
     "license": "MIT",
     "tags": [
       "漫剧/短剧"
+    ],
+    "kind": [
+      "新秀"
+    ]
+  },
+  {
+    "name": "alinuo666/ComfyUI-Banzhang-All",
+    "url": "https://github.com/alinuo666/ComfyUI-Banzhang-All",
+    "stars": 100,
+    "desc": "ComfyUI custom node pack for MiniMax H3 video generation - three-pass workflow, HD video on a 6 GB GPU. 面向 MiniMax H3 的 ComfyUI 中文插件：三采工作流，6GB 显存也能跑高清视频。",
+    "pushed_at": "2026-11-30",
+    "created_at": "2026-11-12",
+    "language": "Python",
+    "license": "GPL-3.0",
+    "tags": [
+      "自动剪辑"
+    ],
+    "kind": [
+      "新秀"
+    ]
+  },
+  {
+    "name": "mojomast/open-higgsfield-skills",
+    "url": "https://github.com/mojomast/open-higgsfield-skills",
+    "stars": 97,
+    "desc": "Agent-agnostic skills that turn one prompt into a video with open-weights ComfyUI workflows (LTX, FLUX Klein, Qwen, Wan) - video-director orchestrator + 35 skills. #OpenSourceHiggsfield",
+    "pushed_at": "2026-10-30",
+    "created_at": "2026-10-30",
+    "language": "Python",
+    "license": "NOASSERTION",
+    "tags": [
+      "自动剪辑"
     ],
     "kind": [
       "新秀"
